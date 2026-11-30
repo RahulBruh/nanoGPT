@@ -1,5 +1,6 @@
-
 # nanoGPT
+
+> **About this repo:** This is [Andrej Karpathy](https://github.com/karpathy)'s [nanoGPT](https://github.com/karpathy/nanoGPT). All of the code here was written by him, and his original commit history is kept intact. I learned how GPTs are built by watching his YouTube lecture, [Let's build GPT: from scratch, in code, spelled out](https://www.youtube.com/watch?v=kCc8FmEb1nY), and I'm keeping this copy as a reference and a place to experiment. The original MIT license and copyright are kept in [LICENSE](LICENSE).
 
 ![nanoGPT](assets/nanogpt.jpg)
 
